@@ -1,2 +1,7 @@
-# README
-SOBRE MIM
+Sou economista formado pela Universidade Federal do Espírito Santo, com Mestrado em Análise Financeira Internacional (MA) pela Newcastle University, Inglaterra. Durante os quatro anos que vivi no Reino Unido, dediquei-me intensamente à minha formação acadêmica, sendo reconhecido com o Contribution Award do programa INTO Newcastle University em 2011, além de desenvolver proficiência avançada no idioma inglês.
+
+Minha trajetória profissional inclui atuação como Diretor Financeiro e Controller, onde liderava equipes, gerenciava processos financeiros complexos e apoiava a tomada de decisões estratégicas com base em dados. Recentemente, ampliei minha experiência para a área de análise de dados, participando de projetos de pré-processamento e análise exploratória de dados, teste de hipóteses e avaliação de métricas de negócio. Durante meu bootcamp, desenvolvi dashboards interativos e apresentações executivas em Tableau, além de implementar um projeto de Teste A/B para uma loja online internacional, avaliando impactos em conversão e engajamento de usuários utilizando Python e SQL.
+
+Busco oportunidades que me permitam aplicar minhas habilidades analíticas e estratégicas em projetos de tecnologia e dados, contribuindo para a tomada de decisões baseada em evidências e crescimento do negócio.
+
+Tenho fluência em inglês, fortes habilidades de liderança, comunicação e relacionamento interpessoal, além de curiosidade constante, capacidade de aprender rapidamente e resolver problemas complexos. Minha formação e experiência técnica me permitem atuar com eficiência em ambientes de análise de dados, tecnologia e inteligência de negócios.
